@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T05:40:59.210241+00:00",
+  "generated_at": "2026-11-29T16:43:26.506232+00:00",
   "source": "Frankfurter v2 · institutional reference rates",
   "demo": false,
   "pairs": {
     "GBP_CNY": {
       "base": "GBP",
       "quote": "CNY",
-      "current": 8.7364,
+      "current": 8.7363,
       "rate_date": "2026-11-29",
       "min_7d": 8.7196,
       "min_30d": 8.7196,
@@ -118,28 +118,28 @@
         },
         {
           "date": "2026-11-26",
-          "rate": 8.7309
+          "rate": 8.7311
         },
         {
           "date": "2026-11-27",
-          "rate": 8.7367
+          "rate": 8.7369
         },
         {
           "date": "2026-11-28",
-          "rate": 8.737
+          "rate": 8.7373
         },
         {
           "date": "2026-11-29",
-          "rate": 8.7364
+          "rate": 8.7363
         }
       ]
     },
     "USD_CNY": {
       "base": "USD",
       "quote": "CNY",
-      "current": 6.6544,
+      "current": 6.654,
       "rate_date": "2026-11-29",
-      "min_7d": 6.6544,
+      "min_7d": 6.654,
       "min_30d": 6.6465,
       "status": "7d_low",
       "history": [
@@ -249,19 +249,19 @@
         },
         {
           "date": "2026-11-26",
-          "rate": 6.663
+          "rate": 6.6625
         },
         {
           "date": "2026-11-27",
-          "rate": 6.657
+          "rate": 6.6564
         },
         {
           "date": "2026-11-28",
-          "rate": 6.6556
+          "rate": 6.655
         },
         {
           "date": "2026-11-29",
-          "rate": 6.6544
+          "rate": 6.654
         }
       ]
     }
