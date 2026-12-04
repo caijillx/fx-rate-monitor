@@ -1,21 +1,17 @@
 {
-  "generated_at": "2026-12-03T23:48:44.799449+00:00",
+  "generated_at": "2026-12-04T12:58:52.937091+00:00",
   "source": "Frankfurter v2 · institutional reference rates",
   "demo": false,
   "pairs": {
     "GBP_CNY": {
       "base": "GBP",
       "quote": "CNY",
-      "current": 8.6616,
-      "rate_date": "2026-12-03",
-      "min_7d": 8.6616,
-      "min_30d": 8.6616,
+      "current": 8.6516,
+      "rate_date": "2026-12-04",
+      "min_7d": 8.6516,
+      "min_30d": 8.6516,
       "status": "30d_low",
       "history": [
-        {
-          "date": "2026-11-04",
-          "rate": 8.9773
-        },
         {
           "date": "2026-11-05",
           "rate": 8.9823
@@ -106,47 +102,47 @@
         },
         {
           "date": "2026-11-27",
-          "rate": 8.7359
+          "rate": 8.7361
         },
         {
           "date": "2026-11-28",
-          "rate": 8.736
+          "rate": 8.7362
         },
         {
           "date": "2026-11-29",
-          "rate": 8.7342
+          "rate": 8.7344
         },
         {
           "date": "2026-11-30",
-          "rate": 8.7052
+          "rate": 8.7054
         },
         {
           "date": "2026-12-01",
-          "rate": 8.6924
+          "rate": 8.6925
         },
         {
           "date": "2026-12-02",
-          "rate": 8.6814
+          "rate": 8.6812
         },
         {
           "date": "2026-12-03",
-          "rate": 8.6616
+          "rate": 8.6604
+        },
+        {
+          "date": "2026-12-04",
+          "rate": 8.6516
         }
       ]
     },
     "USD_CNY": {
       "base": "USD",
       "quote": "CNY",
-      "current": 6.6553,
-      "rate_date": "2026-12-03",
+      "current": 6.656,
+      "rate_date": "2026-12-04",
       "min_7d": 6.6498,
       "min_30d": 6.6498,
       "status": "normal",
       "history": [
-        {
-          "date": "2026-11-04",
-          "rate": 6.6693
-        },
         {
           "date": "2026-11-05",
           "rate": 6.6656
@@ -257,11 +253,15 @@
         },
         {
           "date": "2026-12-02",
-          "rate": 6.6562
+          "rate": 6.6561
         },
         {
           "date": "2026-12-03",
           "rate": 6.6553
+        },
+        {
+          "date": "2026-12-04",
+          "rate": 6.656
         }
       ]
     }
