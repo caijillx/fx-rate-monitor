@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T09:51:53.707370+00:00",
+  "generated_at": "2026-12-19T16:31:27.646589+00:00",
   "source": "Frankfurter v2 · institutional reference rates",
   "demo": false,
   "pairs": {
     "GBP_CNY": {
       "base": "GBP",
       "quote": "CNY",
-      "current": 8.5753,
+      "current": 8.5756,
       "rate_date": "2026-12-19",
       "min_7d": 8.5685,
       "min_30d": 8.5685,
@@ -130,7 +130,7 @@
         },
         {
           "date": "2026-12-19",
-          "rate": 8.5753
+          "rate": 8.5756
         }
       ]
     },
