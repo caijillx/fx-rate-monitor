@@ -1,21 +1,17 @@
 {
-  "generated_at": "2026-12-26T14:40:25.879987+00:00",
+  "generated_at": "2026-12-27T04:23:24.897651+00:00",
   "source": "Frankfurter v2 · institutional reference rates",
   "demo": false,
   "pairs": {
     "GBP_CNY": {
       "base": "GBP",
       "quote": "CNY",
-      "current": 8.5496,
-      "rate_date": "2026-12-26",
-      "min_7d": 8.5469,
-      "min_30d": 8.5469,
+      "current": 8.5502,
+      "rate_date": "2026-12-27",
+      "min_7d": 8.5464,
+      "min_30d": 8.5464,
       "status": "normal",
       "history": [
-        {
-          "date": "2026-11-27",
-          "rate": 8.735
-        },
         {
           "date": "2026-11-28",
           "rate": 8.7347
@@ -122,31 +118,31 @@
         },
         {
           "date": "2026-12-24",
-          "rate": 8.5504
+          "rate": 8.5501
         },
         {
           "date": "2026-12-25",
-          "rate": 8.5469
+          "rate": 8.5464
         },
         {
           "date": "2026-12-26",
-          "rate": 8.5496
+          "rate": 8.5495
+        },
+        {
+          "date": "2026-12-27",
+          "rate": 8.5502
         }
       ]
     },
     "USD_CNY": {
       "base": "USD",
       "quote": "CNY",
-      "current": 6.6872,
-      "rate_date": "2026-12-26",
-      "min_7d": 6.6862,
+      "current": 6.6863,
+      "rate_date": "2026-12-27",
+      "min_7d": 6.6856,
       "min_30d": 6.6507,
       "status": "normal",
       "history": [
-        {
-          "date": "2026-11-27",
-          "rate": 6.6564
-        },
         {
           "date": "2026-11-28",
           "rate": 6.6549
@@ -253,15 +249,19 @@
         },
         {
           "date": "2026-12-24",
-          "rate": 6.6909
+          "rate": 6.6906
         },
         {
           "date": "2026-12-25",
-          "rate": 6.6862
+          "rate": 6.6856
         },
         {
           "date": "2026-12-26",
-          "rate": 6.6872
+          "rate": 6.6866
+        },
+        {
+          "date": "2026-12-27",
+          "rate": 6.6863
         }
       ]
     }
