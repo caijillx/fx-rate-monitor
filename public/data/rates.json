@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T05:01:42.689687+00:00",
+  "generated_at": "2026-12-31T15:58:48.915005+00:00",
   "source": "Frankfurter v2 · institutional reference rates",
   "demo": false,
   "pairs": {
     "GBP_CNY": {
       "base": "GBP",
       "quote": "CNY",
-      "current": 8.4989,
+      "current": 8.482,
       "rate_date": "2026-12-31",
-      "min_7d": 8.4989,
-      "min_30d": 8.4989,
+      "min_7d": 8.482,
+      "min_30d": 8.482,
       "status": "30d_low",
       "history": [
         {
@@ -102,15 +102,15 @@
         },
         {
           "date": "2026-12-24",
-          "rate": 8.5494
+          "rate": 8.5495
         },
         {
           "date": "2026-12-25",
-          "rate": 8.5455
+          "rate": 8.5456
         },
         {
           "date": "2026-12-26",
-          "rate": 8.5487
+          "rate": 8.5488
         },
         {
           "date": "2026-12-27",
@@ -118,28 +118,28 @@
         },
         {
           "date": "2026-12-28",
-          "rate": 8.5413
+          "rate": 8.5412
         },
         {
           "date": "2026-12-29",
-          "rate": 8.5307
+          "rate": 8.5306
         },
         {
           "date": "2026-12-30",
-          "rate": 8.5034
+          "rate": 8.5002
         },
         {
           "date": "2026-12-31",
-          "rate": 8.4989
+          "rate": 8.482
         }
       ]
     },
     "USD_CNY": {
       "base": "USD",
       "quote": "CNY",
-      "current": 6.6675,
+      "current": 6.6651,
       "rate_date": "2026-12-31",
-      "min_7d": 6.6675,
+      "min_7d": 6.6651,
       "min_30d": 6.6521,
       "status": "7d_low",
       "history": [
@@ -253,15 +253,15 @@
         },
         {
           "date": "2026-12-29",
-          "rate": 6.6759
+          "rate": 6.6758
         },
         {
           "date": "2026-12-30",
-          "rate": 6.6682
+          "rate": 6.6678
         },
         {
           "date": "2026-12-31",
-          "rate": 6.6675
+          "rate": 6.6651
         }
       ]
     }
